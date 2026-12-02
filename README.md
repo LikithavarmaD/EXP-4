@@ -74,6 +74,7 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Full wave bridge rectifier with filter
 
+<img width="1060" height="777" alt="WhatsApp Image 2026-12-02 at 6 48 42 PM" src="https://github.com/user-attachments/assets/57de5302-fbbf-46ed-9cf2-ea8e1c98fbf2" />
 
 
 
@@ -85,30 +86,31 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Half wave rectifier without filter – waveform
 
+<img width="769" height="826" alt="WhatsApp Image 2026-12-02 at 6 52 11 PM" src="https://github.com/user-attachments/assets/90eeac6a-76a8-43e7-836e-291f65e89f89" />
 
-<img width="521" height="277" alt="image" src="https://github.com/user-attachments/assets/e0155971-c461-47c0-bf80-232739725731" />
 
 
 **Figure 5:** Proteus waveform – half wave rectifier without filter
 
 ### Half wave rectifier with filter – waveform
 
-<img width="532" height="308" alt="image" src="https://github.com/user-attachments/assets/14d8b63a-44b5-404a-b64c-11850bb5c9ed" />
+<img width="714" height="796" alt="WhatsApp Image 2026-12-02 at 6 53 49 PM" src="https://github.com/user-attachments/assets/84118081-d3bf-4335-a526-c3bc43e139b8" />
+
 
 
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter – waveform
-<img width="536" height="151" alt="image" src="https://github.com/user-attachments/assets/341c66ee-0b93-4bca-a1be-393b748e9448" />
-![Uploading image.png…]()
+<img width="673" height="661" alt="WhatsApp Image 2026-12-02 at 7 04 41 PM" src="https://github.com/user-attachments/assets/0706d3e9-1853-487b-96c9-352f600a0dc6" />
+
 
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
 
-![Uploading image.png…]()
+<img width="1063" height="295" alt="WhatsApp Image 2026-12-02 at 7 09 28 PM" src="https://github.com/user-attachments/assets/f5276fa8-dc13-470d-b09e-c27381ee56c3" />
 
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
